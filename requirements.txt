@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas>=2.0
+requests>=2.31
+pydeck>=0.9
+plotly>=5.20
+pillow>=10.0
+pytest>=8.0
